@@ -1,4 +1,4 @@
-import 'dart:math';
+import 'dart:math' show Random;
 
 /// A Sudoku grid is 81 ints, row by row. 0 = empty, 1..9 = digit.
 typedef Grid = List<int>;
